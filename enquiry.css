@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+}
+
+.enquiry-con{
+    height: 600px;
+    margin-top:100px;
+    display: flex;;
+   gap:40px;
+    background-color: #F1C40F;
+}
+#enquiry{
+    height: 520px;
+    width: inherit;
+}
+
+form{
+    width: 1000px;
+     display:flex;
+     gap:10px;
+    flex-direction: column;
+    padding-top: 20px;;
+    padding-left: 50px;;
+
+}
+  .row{
+display: flex;
+flex-direction: column;
+margin-right:70px;
+justify-content: space-evenly;
+}
+
+.row-1{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+form label{
+    font-size:24px;
+}
+input{
+    height: 50px;
+    width: 400px;
+    border-radius: 10px;;
+    padding: 20px;;
+}
+input::placeholder{
+font-size: 22px;;
+}
+
+#subject{
+    width: 880px;;
+}
+textarea{
+    border-radius: 10px;
+    width: 880px;;
+    border:1px solid black;
+}
+
+textarea::placeholder{
+    font-size: 22px;;
+}

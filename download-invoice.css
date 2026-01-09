@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+}
+
+.downloads{
+    height: 1070px;
+    display: flex;
+    flex-direction: column;
+ }
+
+.download{
+    height: 130px;
+    margin-top:100px;
+    display: flex;
+    width: 1400px;
+     justify-content: space-evenly;
+    margin-left:50px;
+    background-color: #f5c400;
+    
+}
+ 
+.d{
+    padding: 10px;
+    font-size: 22px;;
+}
+.invoice{
+    background-color: white;
+    border:1px solid black;
+    height: 45px;
+    padding: 5px;;
+    width: 250px;
+
+    border-radius: 10px;;
+    text-align: center;
+    margin-top:30px;
+}
+
+.image35{
+    height: 180px;
+    width: 150px;
+    object-fit: cover;
+}
+.slot-1{
+    display: flex;
+        margin-left:195px;
+    justify-content: space-between;
+    height: 180px;
+    width: 1100px;
+   
+ 
+    border:1px solid black;
+}
+.slot-1 p{
+   padding: 10px;;
+   margin-top: 60px;
+   font-size: 22px;
+}
+
+.shipping{
+    display: flex;
+    height: 100px;
+    width: 1100px;
+     margin-left:198px;
+    justify-content: space-between;
+    border:1px solid black;
+    padding: 20px;
+    margin-top:40px;
+    font-size: 24px;
+    background-color: #f5c400;
+}
+
+.taxes{
+     height: 100px;
+    width: 1100px;
+    margin-top:50px;
+     margin-left:198px;
+     display: flex;
+     font-size: 24px;;
+     padding: 20px;;
+      justify-content: space-between;
+}
+
+.track{
+    background-color: #f5c400;
+    color:white;
+    height: 50px;
+    width: 150px;
+    padding: 10px;
+    font-size:22px;
+    border-radius: 10px;;
+    text-align: center;
+   margin-left: 1150px;
+    ;
+}
+
+.track a{
+    color:white;
+    text-decoration: none;
+}
+
+.invoice a{
+    color:black;
+    text-decoration: none;
+    cursor:pointer;
+}

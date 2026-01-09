@@ -1,0 +1,122 @@
+ 
+
+.account-container {
+  width: 90%;
+  margin: 30px auto;
+  margin-top:100px;
+}
+
+.title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+/* MAIN LAYOUT */
+.account-content {
+  display: flex;
+  gap: 80px;
+
+}
+
+/* LEFT MENU */
+.account-menu {
+  width: 320px;
+  display: flex;
+  margin-top:30px;
+  flex-direction: column;
+  gap: 30px;
+
+}
+
+.account-menu button {
+  padding: 28px;
+  font-size: 20px;
+ 
+  border-radius: 18px;height: 150px;;
+  border: 1px solid #000;
+   
+ background-color: #F1C40F;  cursor: pointer;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+.account-menu button.active a
+{
+    color: white;
+    font-weight: 600;
+
+}
+.account-menu .active {
+  background-color:black;
+  color: #fff;
+  border: none;
+}
+ 
+ 
+/* RIGHT CONTENT */
+.profile-section {
+  flex: 1;
+  position: relative;
+}
+
+ 
+
+/* FORM */
+.profile-form {
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap:50px;
+  
+}
+
+.row label{
+    font-size: 24px;;
+}
+.row input{
+    height: 60px;
+    width: 350px;
+    border-radius: 10px;
+ }
+
+ input{
+      height: 60px;
+    width: 900px;
+    border-radius: 10px;
+ }
+ label{
+        font-size: 24px;;
+ }
+ 
+/* FIRST + LAST NAME ROW */
+.row {
+  display: flex;
+  gap: 30px;
+}
+
+.row div {
+  flex: 1;
+}
+
+
+#btn47
+{
+    border:none;
+    height: 80px;
+    width: 200px;
+  background-color:#F1C40F;
+  border:1px solid black;
+    color: white;
+      font-size: 20px;
+border-radius: 10px;;
+margin-left:10px;
+font-weight: 600;
+margin-top:40px;
+
+}
+
+.account-menu button a{
+    color: black;
+    text-decoration: none;
+
+    
+}

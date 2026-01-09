@@ -1,0 +1,147 @@
+.proceeded{
+    margin-top: 100px;
+    height: 1300px;
+    border: 1px solid black;
+}
+.proceeded h1{
+    text-align: center;
+}
+.image35{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+}
+.slot-1{
+    display: flex;
+    justify-content: space-between;
+    height: 150px;
+    width: 900px;
+    margin:auto;
+ 
+    border:1px solid black;
+}
+.slot-1 p{
+   padding: 10px;;
+   margin-top: 50px;
+   font-size: 22px;
+}
+.slot-2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top:50px;
+}
+
+
+.order h2{
+    margin-left:20px;
+}
+.order{
+    
+    height: 380px;
+    width: 350px;
+    padding: 10px;;
+    border:1px solid black;
+    border-radius: 10px;
+    box-shadow: 2px 5px 2px lightgrey;
+}
+.total{
+   
+    font-size:22px;
+     height: 70px;
+     width: 400px;
+    padding: 10px;;
+    margin-left:30px;
+}
+
+ .table{
+    display: flex;
+    height: auto;
+    width: 250px;
+  font-size: 15px;
+    justify-content: space-evenly;
+}
+ .pay-mode{
+    display: flex;
+    margin-top:100px;
+ }
+
+ #gpay{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+ }
+
+ .image45{
+    height: 500px;
+    width: 450px;
+    object-fit: cover;
+ }
+
+ .slot-3{
+    display: flex;
+    margin-left:100px;
+    margin-top:50px;
+    justify-content: space-evenly;
+ }
+ .selection{
+    height: 400px;
+    width: 600px;
+    border: 2px dashed black;
+    border-radius: 10px;;
+  
+
+ }
+
+ .select-1{
+    display: flex;
+    justify-content: space-around;
+ }
+ .payment{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    margin-top:80px;
+    border: 1px solid black;
+    border-radius: 10px;;
+ }
+ .info{
+    font-size: 24px;
+    margin-top:60px;
+ }
+ .info input{
+    height: 40px;
+    width: 250px;
+    border-radius: 10px;
+ }
+
+ #proceed{
+    background-color: #F1C40F;
+    height: 35px;
+    width: 100px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left:100px;
+    font-size: 24px;
+    color:black;
+    cursor:pointer;
+ }
+ #proceed-bg {
+  position: fixed;
+  inset: 0;
+  top: 230px;
+  left:785px;
+    height: 410px;
+    width: 610px;
+  background: url("./images/payment-1.png") center/cover no-repeat;
+  display: none;
+    animation: bgFlash 1s infinite;
+  z-index: 9999;
+}
+
+ @keyframes bgFlash {
+  0%   { filter: brightness(1.3); }
+  25%  { filter: brightness(1); }
+  50%  { filter: brightness(1.3); }
+  75%  { filter: brightness(1); }
+  100% { filter: brightness(1.3); }
+}

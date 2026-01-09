@@ -1,0 +1,71 @@
+*{
+    box-sizing: border-box;
+}
+.contact{
+    margin-top:100px;
+}
+.contact h1{
+    text-align: center;
+}
+
+.yellow{
+    display: flex;
+    padding: 30px;;
+    margin-left:100px;;
+
+}
+#yellow{
+    height: 300px;
+    width: 300px;;
+    object-fit: cover;
+    border:1px solid #F1C40F;
+}
+
+.y-con{
+    background-color: #F1C40F;
+    height: 300px;
+    width: 1000px;
+     border:1px solid black;
+     padding: 30px;;
+}
+
+.y-con p{
+    font-size: 30px;;
+    padding: 25px;;
+ }
+
+ .main{
+    padding: 30px;;
+ }
+
+ .main p{
+    font-size:30px;
+ }
+
+ .call{
+    display: flex;
+    justify-content: space-evenly;
+    
+ }
+
+  .call h4{
+    font-size:30px; 
+  }
+
+  .number{
+    display: flex;
+    justify-content: space-evenly;
+    font-size:24px;
+  }
+
+.list-3  .social{
+    display: flex;
+    margin-left:50px;
+    font-size:35px;
+        gap:120px;
+
+  }
+.list-3  .social-1 ul{
+    display: flex;
+    
+  }

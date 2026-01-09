@@ -1,0 +1,49 @@
+.gift-gallery{
+    margin-top:100px;
+}
+.gift-gallery h1,.gift-gallery h3{
+    text-align: center;
+}
+#watch{
+    height: 300px;
+    width: inherit;
+    margin-top:50px;
+}
+#jumka{
+    height: 400px;
+    width: inherit;
+}
+.gallery-img{
+    display: flex;
+    justify-content: space-evenly;
+}
+.gallery-info{
+    display: flex;
+    justify-content: space-evenly;
+}
+#speaker{
+    height: 400px;
+    width: inherit;
+}
+
+.gallery-info ul{
+    font-size: 24px;;
+}
+
+#coffee,#perfume{
+    height: 400px;
+    width: inherit;
+}
+
+.gallery-info-2{
+    display: flex;
+    justify-content: space-evenly;
+}
+.gallery-list{
+    display: flex;
+    justify-content: flex-end;
+    margin-right:200px;
+}
+.gallery-list ul{
+    font-size:24px;
+}

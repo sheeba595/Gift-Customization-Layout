@@ -1,0 +1,136 @@
+.billing{
+    margin-top:100px;
+    display: flex;
+    height: 1200px;
+    gap:30px;
+    width: 1400px;
+    margin-left: 30px;;
+ }
+
+.bottom{
+    height: 530px;
+    width: 320px;
+   
+    object-fit: cover;;
+}
+
+.order h2{
+    margin-left:20px;
+}
+.order{
+    
+    height: 450px;
+    width: 300px;
+    padding: 10px;;
+    border:1px solid black;
+    border-radius: 10px;
+    box-shadow: 1px 2px 2px lightgrey;
+}
+.total{
+   
+    font-size:22px;
+     height: 70px;
+     width: 400px;
+    padding: 10px;;
+    margin-left:30px;
+}
+
+ .table{
+    display: flex;
+    height: auto;
+    width: 250px;
+  font-size: 15px;
+    justify-content: space-around;
+}
+
+.pay{
+    background-color: #F1C40F;
+    height: 40px;
+    font-size: 24px;
+    color: white;
+    width: 300px;
+    border-radius: 10px;;
+    text-align: center;
+   
+}
+.pay a{
+    color: white;
+    text-decoration: none;
+}
+
+.billing-1{
+    background-color: #F1C40F;
+    height: 1100px;
+    width: 1200px;
+    border-radius: 10px;
+  padding: 10px;;
+    border:1px solid black;
+}
+.billing-1 h2{
+    font-size:30px;
+    margin-left: 40px;;
+}
+
+.billing-1 form{
+      display: flex;
+      padding: 20px;;
+    flex-direction: column;
+    font-size: 24px;;
+}
+
+.row-1{
+    display: flex;
+  gap:40px;
+    margin-right:100px;;
+}
+.row input{
+    display: flex;
+    flex-direction: column;
+
+}
+.billing-1 form input{
+    height: 50px;
+    width: 900px;
+    border-radius: 10px;;
+}
+ 
+.billing-1 form input{
+    height: 50px;
+    width: 930px;
+    padding: 10px;;
+}
+.delivery {
+  display: flex;
+  gap: 30px;
+}
+
+.d-1 {
+  border: 1px solid black;
+  height: 45px;
+  width: 360px;
+  display: flex;
+  align-items: center;       
+  background-color: white; /* vertical centering */
+  gap: 10px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 10px;;
+  cursor: pointer;
+  white-space: nowrap;        /* 🚨 PREVENTS TEXT BREAKING */
+}
+
+/* radio button size */
+.d-1 input[type="radio"] {
+  transform: scale(0.75);
+ 
+}
+
+/* text span */
+.d-1 span {
+  line-height: 1;
+}
+
+
+.billing-1 form input::placeholder{
+    font-size:24px;
+}

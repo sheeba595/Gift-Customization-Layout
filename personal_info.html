@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Info</title>
+    <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="./personal_info.css">
+      <link rel="stylesheet" href="./home.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="img">
+                <img src="./images/logo.png" class="flicker-img" alt="logo" id="img1">
+                <img src="./images/sign.png" alt="sign" id="sign">
+               
+            </div>
+           <div class="menus">
+             <ul type="none">
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./category.html">Categories</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./blogs.html">Blogs</a></li>
+                <li><a href="./contact.html">Contact us</a></li>
+                <li><a href="./about.html">About us</a></li>
+            </ul>
+           </div>
+<div class="icons">
+               <img src="./images/user.png" alt="profile-pic" id="user">
+           <a href="./wishlist.html"><i  class="fa-regular plain-heart fa-heart"></i> </a>
+                     <a style="color:black;" href="./add_to_cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i id="bell" class="fa-regular fa-bell"></i>
+</div>
+        
+        </nav>
+    <div class="search">
+    Search <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>  <i class="fa-solid fa-magnifying-glass search-icon"></i>
+</div>
+    </header>
+
+
+ <div id="notification">
+          <h4>🎁Order / Delivery Notifications   <span onclick="popup()" style="cursor:pointer; float:right;">✖</span><form action="">
+</h4>
+<p>We offer fast and reliable delivery to ensure your gifts arrive fresh , on time ,
+    and beautifully packaged. Choose from standard , express , or same-day delivery options at checkout.
+</p>        </div>
+
+
+
+         <!-- profile ddropdown -->
+<div class="profile-dropdown" id="profileDropdown">
+  <h4>My Account</h4>
+        <hr style="margin:0; padding:0; border:1px solid #ccc;">
+  <ul>
+    <li><a href="./personal_info.html">Account Information</a></li>
+    <li><a href="./download-invoice.html">My Order</a></li>
+    <li><a href="./track-order.html">Tracking Order</a></li>
+    <li><a href="./password.html">Password Manager</a></li>
+    <li><a  href="./logout.html">Logout</a></li>
+  </ul>
+</div>
+
+
+
+
+
+ <div class="account-container">
+  <h2 class="title">My Account</h2>
+
+  <div class="account-content">
+    <!-- LEFT MENU -->
+    <div class="account-menu">
+      <button class="active"><a href="../html/personal_info.html">Personal Information</a></button>
+      <button><a style="   font-weight: 600;
+  color: white;" href="../html/my_order.html">My Order</a></button>
+      <button><a style="   font-weight: 600;
+  color: white;" href="../html/password_manager.html">Password Manager</a></button>
+      <button><a style="   font-weight: 600;
+  color: white;" href="../html/logout.html">Logout</a></button>
+    </div>
+
+ 
+    <!-- RIGHT CONTENT -->
+    <div class="profile-section">
+     
+
+      <form class="profile-form">
+        <div class="row">
+          <div>
+            <label>First Name</label>
+            <input type="text">
+          </div>
+
+          <div>
+            <label>Last Name</label>
+            <input type="text">
+          </div>
+        </div> 
+<br><br><br><br>
+        <label>E-mail</label>
+        <input type="email" >
+<br><br><br><br>
+        <label>Phone</label>
+        <input type="text">
+<br><br><br><br><br><br>
+        <label>Gender</label>
+        <input type="text">
+      </form><br><br>
+      <button id="btn47">Update Change</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+     <footer>
+<div class="footer-1">
+    <div class="footer-img " >
+    <img src="./images/logo.png" alt="footer" class="flicker-img" id="footer">
+    <img src="./images/footer-sign.png" alt="sign">
+</div>
+<div class="footer-content">
+    <ul type="none">
+        <li>Customer Service</li>
+        <li>My Account</li>
+        <li>Checkup</li>
+        <li>FAQ</li>
+        <li>Return</li>
+    </ul>
+</div>
+<div class="footer-content">
+    <ul type="none">
+        <li>Company</li>
+        <li>About us</li>
+        <li>Blogs</li>
+        <li>Contact us</li>
+        <li>Career</li>
+    </ul>
+</div>
+<div class="footer-content">
+    <ul type="none">
+<li>Our Information</li>
+<li>Privacy</li>
+<li>Terms & Condition</li>
+<li>Customer Feedback</li>
+    </ul>
+</div>
+<div class="footer-content">
+    <ul type="none">
+        <li>Mobile: 123-456-789</li>
+        <li>Email:_vibeygif@gmail.com</li>
+        <li>Address: 12,North City-001</li>
+        <li>
+   <i class="fab fa-whatsapp"></i>           <i class="fab fa-facebook-f"></i>   <i class="fab fa-instagram"></i>
+              
+        </li>
+    </ul>
+</div>
+
+</div>
+<div class="copy">
+    <p>&copy;2025 Giftey.co.All rights reserved.</p>
+    <p><strong>Terms & Conditions | Privacy Policy</strong></p>
+</div>
+
+     </footer>
+
+
+<script src="./script.js"></script>
+</body>
+</html>

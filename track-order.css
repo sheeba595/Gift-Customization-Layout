@@ -1,0 +1,124 @@
+*{
+    box-sizing: border-box;
+}
+
+.area{
+    height: 850px;
+}
+.tracking-card {
+  background: #F1C40F;
+  padding: 40px;
+  border-radius: 15px;
+  width: 90%;
+  margin: 40px auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.step {
+  text-align: center;
+  width: 20%;
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.date, .time {
+  font-size: 16px;
+}
+
+.expected {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Icons */
+.icon {
+  width: 28px;
+  height: 28px;
+  background: #9EFF00;
+  color: black;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+  font-weight: bold;
+}
+
+.icon.empty {
+  background: white;
+  border-radius: 50%;
+}
+
+/* Progress Line */
+.progress-line {
+  position: relative;
+  height: 4px;
+  background: white;
+  margin: 20px 0 0;
+  border-radius: 10px;
+}
+
+.progress-line .progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 40%; /* completed progress */
+  background: #9EFF00;
+  border-radius: 10px;
+}
+
+/* Completed step text */
+.step.completed .title {
+  font-weight: 600;
+}
+.track-head{
+    margin-top:100px;
+    padding-left: 20px;;
+}
+.track-head h1{
+text-align: center;
+text-shadow: 1px 2px 1px lightgrey;
+}
+.track-head h3{
+    font-size:30px;
+    padding: 20px;
+
+}
+.track-head p{
+    font-size: 24px;;
+    padding-left:40px ;
+}
+
+
+
+.image35{
+    height: 180px;
+    width: 150px;
+    object-fit: cover;
+}
+.slot-1{
+    display: flex;
+        margin-left:195px;
+    justify-content: space-between;
+    height: 180px;
+    width: 1100px;
+   
+ 
+    border:1px solid black;
+}
+.slot-1 p{
+   padding: 10px;;
+   margin-top: 60px;
+   font-size: 22px;
+}
